@@ -28,12 +28,12 @@
   </ul>
   
   <p>
-    As a developer, I check every build twice: once as a user, and once as a search crawler. To make sure both experience what I intended them to. I call it "User-Crawler POV Development". In corporate vocabulary (some call it AI slop), that's apparently called having a keen eye for detail.
+    As a developer, I check every build twice: once as a user, and once as a search crawler. I do this to make sure both experience what I intended. I call it "User-Crawler POV Development". In corporate vocabulary (some call it AI slop), that's apparently called having a keen eye for detail.
 
-In my MERN stack developer journey, I've built products for both B2B and B2C brands. When shipping internal business dashboards, I set up proper authentication and authorization, while configuring robots.txt to discourage compliant crawlers from accessing private routes. When shipping public storefronts, I do the exact opposite, optimizing structure, metadata, and crawlability to help search engines discover and understand every product. After every responsive deploy, I check it on my actual phone, not just browser DevTools, to verify the real user experience.</br></br>I feel comfortable while working with the following techs:</br>
+In my MERN stack developer journey, I've built products for both B2B and B2C brands. When shipping internal business dashboards, I set up proper authentication and authorization, while configuring robots.txt to discourage compliant crawlers from accessing private routes. When shipping public storefronts, I do the opposite, optimizing structure, metadata, and crawlability so search engines can discover and understand every product. After every responsive deploy, I check it on my actual phone, not just browser DevTools, to verify the real user experience.</br></br>I feel comfortable while working with the following techs:</br>
     <p>
     <a href="https://skillicons.dev">
-      <img src="https://skillicons.dev/icons?i=nextjs,mongodb,expressjs,react,tailwind,git,github,py,c" />
+      <img src="https://skillicons.dev/icons?i=nextjs,mongodb,expressjs,react,tailwind,git,github" />
     </a>
   </p>
   </p>
