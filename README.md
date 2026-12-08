@@ -28,7 +28,9 @@
   </ul>
   
   <p>
-    I’m a <b>Fullstack Developer</b> who enjoys turning ideas into clean, fast, and user-friendly web applications. I primarily work with <b>MERN Stack</b> focusing on building interfaces that are both performant and accessible. I enjoy solving problems, learning new technologies, and contributing to developer communities. Currently, I am open to <b>Fullstack Developer</b> roles.</br></br>I feel comfortable while working with following techs:</br>
+    As a developer, I check every build twice: once as a user, and once as a search crawler. To make sure both experience what I intended them to. I call it "User-Crawler POV Development". In corporate vocabulary (some call it AI slop), that's apparently called having a keen eye for detail.
+
+In my MERN stack developer journey, I've built products for both B2B and B2C brands. When shipping internal business dashboards, I set up proper authentication and authorization, while configuring robots.txt to discourage compliant crawlers from accessing private routes. When shipping public storefronts, I do the exact opposite, optimizing structure, metadata, and crawlability to help search engines discover and understand every product. After every responsive deploy, I check it on my actual phone, not just browser DevTools, to verify the real user experience.</br></br>I feel comfortable while working with the following techs:</br>
     <p>
     <a href="https://skillicons.dev">
       <img src="https://skillicons.dev/icons?i=nextjs,mongodb,expressjs,react,tailwind,git,github,py,c" />
@@ -36,12 +38,7 @@
   </p>
   </p>
 </div>
-</br>
-Currently, I am working with the following projects: </br></br>
-- <b>TagForge</b>: An automated OpenGraph tags, robots.txt, and sitemap.xml, etc., generator</br>
-- <b>Invoice Generator</b>: A free and open-source invoice generator for individuals and businesses </br>
-- <b>I can see you</b>: A fingerprint generator that demonstrates how websites can track user even in incognito
-</br>
+
 <hr>
 
 <div id="user-content-toc">
